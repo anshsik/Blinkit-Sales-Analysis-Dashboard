@@ -1,4 +1,4 @@
-# Blinkit Sales Analysis Dashboard (Excel)
+# Blinkit Sales Analysis Report (Excel)
 
 An Excel-based sales analytics dashboard created to analyze Blinkit grocery sales data across products, outlets, and customer purchase patterns. The dashboard focuses on descriptive analytics using structured transactional data to generate clear, business-relevant insights.
 
