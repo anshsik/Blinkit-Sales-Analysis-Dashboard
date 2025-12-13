@@ -61,4 +61,5 @@ The analysis is based on sales data containing the following key attributes:
 ## Videos
 ### Demo
 
-![blinkit video ](https://github.com/user-attachments/assets/fef23068-31b5-4f1e-bf20-91315b56ab43)
+![blinkit video (1)](https://github.com/user-attachments/assets/416fb5b8-5a6a-4bfa-8f39-38c2d2f1b444)
+
